@@ -20,3 +20,6 @@
         |-- README.md                            --(Read file instructions to execute these scripts)
 
  
+Note: complete repo structure in under [automation](https://github.com/rawi9516/sample_devops_codes/tree/main/automation) and 
+      sample screen shots at [sample_images](https://github.com/rawi9516/sample_devops_codes/tree/main/sample_images)
+     
